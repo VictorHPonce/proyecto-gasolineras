@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-azulH2: #2983a6;
+  --color-celesteH2: #6aaed9;
+  --color-grisH2: #0d0d0d;
+  --color-verdeH2: #93bfa3;
+  --color-verdeClaroH2: #88bfb5;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  @apply bg-grisH2 text-white min-h-screen w-full;
+}
+
+@keyframes moveGrid {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: 100px 100px, 100px 100px; }
+}

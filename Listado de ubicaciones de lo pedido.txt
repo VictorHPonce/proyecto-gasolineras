@@ -1,0 +1,18 @@
+Listado de ubicaciones de lo pedido en la actividad:
+
+El Diagrama E/R.  se encuentra en : proyecto-gasolineras\database\docs\DiagramadeEntidadRelacion.pdf
+
+El Archivo DDL con el esquema : proyecto-gasolineras\database\init\001_schema.sql
+
+Código de ingesta de datos: proyecto-gasolineras\database\init\001_stored_procedures.sql
+
+Consultas SQL: proyecto-gasolineras\database\init\001_consultas.sql
+
+Vídeomemoria :
+
+frontend puerto 3000
+backend puerto 5000
+pgadmin puerto 5050
+PostgreSQL puerto 5432
+
+no tiene carpeta node_module ni el backend, ni frontend. En cada ruta tanto de backend como frontend npm i. Para arrancar el proyecto si es en local npm run dev en cada ruta. Si es con Docker ya se encarga Docker de ejecutar todo.

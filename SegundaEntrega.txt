@@ -1,0 +1,6 @@
+Enlace de la video Memoria:
+
+
+Para conectar con pgAdmin con docker ejecutar docker compose  puerto 5050 y los datos de accesos estan en el .env
+
+Las consultas de los indices estan en database/init/04_index-sql
